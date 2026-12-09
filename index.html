@@ -48,13 +48,11 @@
     <a href="#" class="nav-logo">⚡ AnnMax</a>
     <ul class="nav-links">
       <li><a href="#about" data-i18n="navAbout">About</a></li>
-      <li><a href="#skills" data-i18n="navSkills">Skills</a></li>
       <li><a href="#extensions" data-i18n="navExtensions">Extensions</a></li>
       <li><a href="#pwa" data-i18n="navPwa">PWA</a></li>
       <li><a href="#products" data-i18n="navProducts">Products</a></li>
       <li><a href="#blog" data-i18n="navBlog">Blog</a></li>
       <li><a href="#custom" data-i18n="navCustom">Custom Dev</a></li>
-      <li><a href="#feedback" data-i18n="navFeedback">Feedback</a></li>
       <li><a href="#contact" data-i18n="navContact">Contact</a></li>
       <li><a href="https://annmax1983.com" target="_blank" rel="noopener" style="color:var(--accent);">Official Website</a></li>
     </ul>
@@ -202,7 +200,7 @@
     <h2 class="section-title" data-i18n="extTitle">My Extensions</h2>
     <p class="section-subtitle" data-i18n="extSubtitle">28 lightweight browser extensions — core features free forever, privacy-first, local-first</p>
   </div>
-  <div class="ext-grid">
+  <div class="ext-grid limit-6">
 
     <div class="ext-card reveal">
       <img src="images/pic-convert.webp" alt="Image Format Converter" class="ext-screenshot" loading="lazy" width="360" height="538">
@@ -836,8 +834,10 @@
       </div>
     </div>
   </div>
-  <div style="text-align:center;margin-top:2rem;">
+  <div style="text-align:center;margin-top:2rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+    <button type="button" class="btn btn-outline ext-toggle" data-target="#extensions .ext-grid" data-more="Show all 28 extensions" data-less="Show fewer" aria-expanded="false">Show all 28 extensions</button>
     <a href="blog.html" class="btn btn-outline" style="display:inline-block;">Read How These Are Built →</a>
+    <a href="https://annmax1983.com/extensions/" target="_blank" rel="noopener" class="btn btn-outline" style="display:inline-block;">Browse on annmax1983.com →</a>
   </div>
 </section>
 
@@ -1100,127 +1100,62 @@
     <h2 class="section-title" data-i18n="blogTitle">Technical Articles</h2>
     <p class="section-subtitle" data-i18n="blogSubtitle">Sharing 18 years of development experience</p>
   </div>
-  <div class="blog-grid">
-    <a href="blog/reminder-dedupe-key-and-quiet-hours.html" class="blog-card reveal">
+  <div class="blog-grid" id="homeBlogGrid">
+    <!-- BLOG_CARDS:START -->
+    <a href="blog/browsingdata-origin-scoping.html" class="blog-card reveal" data-date="2026-11-27" data-tags="Chrome Extensions,MV3,Privacy">
       <div class="blog-date">2026-11</div>
-      <h3>The Hard Part of a Reminder System Is Deciding Not to Send</h3>
-      <p>CertTrack reminds employers before their workers' credentials expire. No cron, one outbox, and three decisions that matter more than the SMTP call: the dedupe key, the account time zone, quiet hours.</p>
-      <span class="blog-tag">CertTrack</span>
+      <h3>browsingData Ignores Your Origin List for Four of Nine Data Types</h3>
+      <p>chrome.browsingData.remove accepts an origins array and quietly applies it to only some data types. Downloads, form data, passwords and history ignore it entirely — and how VKT CleanMate routes around it.</p>
+      <span class="blog-tag">Chrome Extensions</span>
+      <span class="blog-tag">MV3</span>
+      <span class="blog-tag">Privacy</span>
     </a>
-    <a href="blog/astro-i18n-marketing-site-for-slack-app.html" class="blog-card reveal">
-      <div class="blog-date">2026-11</div>
-      <h3>Why My Slack App's Website Contains No Slack Code</h3>
-      <p>vkt-site is the marketing site for a Slack app, and the load-bearing decision was to keep every OAuth, webhook and Block Kit line in the backend repo. What one Astro catch-all route, four locales and zero shipped JavaScript can honestly own.</p>
-      <span class="blog-tag">VKT Workspace</span>
-    </a>
-    <a href="blog/zero-dependency-static-generator-for-desktop-tools.html" class="blog-card reveal">
-      <div class="blog-date">2026-11</div>
-      <h3>Sixty-Six Static Pages Built With Nothing but Node</h3>
-      <p>How the VKT Toolkit site gets built: a zero-dependency Node script that renders six languages as real HTML files, puts a content fingerprint on every download link, and refuses to write a version number twice.</p>
-      <span class="blog-tag">VKT Toolkit</span>
-    </a>
-    <a href="blog/unwrap-redirects-without-fetching.html" class="blog-card reveal">
+
+    <a href="blog/unwrap-redirects-without-fetching.html" class="blog-card reveal" data-date="2026-11-27" data-tags="VKT LinkClean,Privacy,Browser Extensions">
       <div class="blog-date">2026-11</div>
       <h3>Unwrapping Redirect URLs Without Fetching Them (2026)</h3>
       <p>VKT LinkClean resolves Google, Facebook and Safe Links wrappers by local, hop-limited parsing — never a fetch — so no link ever leaves the browser.</p>
       <span class="blog-tag">VKT LinkClean</span>
+      <span class="blog-tag">Privacy</span>
+      <span class="blog-tag">Browser Extensions</span>
     </a>
-    <a href="blog/article-extraction-scoring.html" class="blog-card reveal">
+
+    <a href="blog/reminder-dedupe-key-and-quiet-hours.html" class="blog-card reveal" data-date="2026-11-25" data-tags="Data Pipelines,Algorithms,Debugging">
+      <div class="blog-date">2026-11</div>
+      <h3>The Hard Part of a Reminder System Is Deciding Not to Send</h3>
+      <p>CertTrack reminds employers before their workers' credentials expire. No cron, one outbox, and three decisions that matter more than the SMTP call: the dedupe key, the account time zone, quiet hours.</p>
+      <span class="blog-tag">Data Pipelines</span>
+      <span class="blog-tag">Algorithms</span>
+      <span class="blog-tag">Debugging</span>
+    </a>
+
+    <a href="blog/astro-i18n-marketing-site-for-slack-app.html" class="blog-card reveal" data-date="2026-11-25" data-tags="Frontend,Tooling,Privacy">
+      <div class="blog-date">2026-11</div>
+      <h3>Why My Slack App's Website Contains No Slack Code</h3>
+      <p>vkt-site is the marketing site for a Slack app, and the load-bearing decision was to keep every OAuth, webhook and Block Kit line in the backend repo. What one Astro catch-all route, four locales and zero shipped JavaScript can honestly own.</p>
+      <span class="blog-tag">Frontend</span>
+      <span class="blog-tag">Tooling</span>
+      <span class="blog-tag">Privacy</span>
+    </a>
+
+    <a href="blog/zero-dependency-static-generator-for-desktop-tools.html" class="blog-card reveal" data-date="2026-11-25" data-tags="Tooling,Performance,Debugging">
+      <div class="blog-date">2026-11</div>
+      <h3>Sixty-Six Static Pages Built With Nothing but Node</h3>
+      <p>How the VKT Toolkit site gets built: a zero-dependency Node script that renders six languages as real HTML files, puts a content fingerprint on every download link, and refuses to write a version number twice.</p>
+      <span class="blog-tag">Tooling</span>
+      <span class="blog-tag">Performance</span>
+      <span class="blog-tag">Debugging</span>
+    </a>
+
+    <a href="blog/article-extraction-scoring.html" class="blog-card reveal" data-date="2026-11-19" data-tags="PrintClean,Print,Browser Extensions">
       <div class="blog-date">2026-11</div>
       <h3>Scoring Paragraphs to Find the Article on a Page (2026)</h3>
       <p>PrintClean finds the article with paragraph scoring, ancestor decay and a tightening pass, then rebuilds it as a whitelist clone typeset for paper.</p>
       <span class="blog-tag">PrintClean</span>
+      <span class="blog-tag">Print</span>
+      <span class="blog-tag">Browser Extensions</span>
     </a>
-    <a href="blog/tab-sessions-without-a-server.html" class="blog-card reveal">
-      <div class="blog-date">2026-11</div>
-      <h3>Saving Tab Sessions Without a Server (2026)</h3>
-      <p>TabCoffer saves named tab sessions with chrome.tabs and storage.local, restores them in one click, and backs up to a JSON file you own — no account, no cloud.</p>
-      <span class="blog-tag">TabCoffer</span>
-    </a>
-    <a href="blog/remember-scroll-position-on-long-pages.html" class="blog-card reveal">
-      <div class="blog-date">2026-11</div>
-      <h3>How to Remember Your Scroll Position on Long Pages (2026)</h3>
-      <p>ReadPos saves your scroll position locally with a debounced write, restores it after confirmation, and keeps a pausable per-site history.</p>
-      <span class="blog-tag">ReadPos</span>
-    </a>
-    <a href="blog/bookmark-login-pages-without-saving-passwords.html" class="blog-card reveal">
-      <div class="blog-date">2026-11</div>
-      <h3>How to Bookmark Login Pages Without Saving Passwords (2026)</h3>
-      <p>LoginDock bookmarks login pages without ever reading or storing a password — your browser fills the credentials and you reopen in one click.</p>
-      <span class="blog-tag">LoginDock</span>
-    </a>
-    <a href="blog/record-tab-audio-to-mp3-locally.html" class="blog-card reveal">
-      <div class="blog-date">2026-11</div>
-      <h3>How to Record Tab Audio to MP3 Without Uploading It (2026)</h3>
-      <p>TabTape records one tab's audio to MP3 locally in one-second blocks, into your own Downloads/TabTape folder — never uploaded.</p>
-      <span class="blog-tag">TabTape</span>
-    </a>
-    <a href="blog/copy-text-from-screenshot-without-uploading.html" class="blog-card reveal">
-      <div class="blog-date">2026-11</div>
-      <h3>How to Copy Text From a Screenshot Without Uploading It (2026)</h3>
-      <p>SnapOCR copies text from a screenshot without uploading it: crop in memory, recognize with local Tesseract WASM, and work offline.</p>
-      <span class="blog-tag">SnapOCR</span>
-    </a>
-    <a href="blog/calculate-real-amazon-fba-profit.html" class="blog-card reveal">
-      <div class="blog-date">2026-11</div>
-      <h3>How to Calculate Real Amazon FBA Profit Per Product (2026)</h3>
-      <p>MarginMate calculates real Amazon FBA profit per product locally, with FBA fees, commission, storage and VAT broken out line by line.</p>
-      <span class="blog-tag">MarginMate</span>
-    </a>
-    <a href="blog/full-page-screenshot-stitching.html" class="blog-card reveal">
-      <div class="blog-date">2026-10</div>
-      <h3 data-i18n="blog11Title">Full-Page Screenshots in Chrome Extensions: Stitching, Fixed Elements and Memory Limits</h3>
-      <p data-i18n="blog11Desc">captureVisibleTab quota pacing, scroll-and-stitch with devicePixelRatio, hiding fixed headers, canvas size limits, and the CDP captureBeyondViewport alternative.</p>
-      <span class="blog-tag">Chrome Extensions</span>
-    </a>
-    <a href="blog/totp-web-crypto-implementation.html" class="blog-card reveal">
-      <div class="blog-date">2026-10</div>
-      <h3 data-i18n="blog12Title">TOTP from Scratch: Building an Offline 2FA Authenticator with Web Crypto</h3>
-      <p data-i18n="blog12Desc">Implement RFC 6238 in the browser with zero dependencies: Base32, HMAC via Web Crypto, dynamic truncation, otpauth URIs, and RFC test vectors.</p>
-      <span class="blog-tag">Security</span>
-    </a>
-    <a href="blog/perceptual-hash-image-dedup.html" class="blog-card reveal">
-      <div class="blog-date">2026-10</div>
-      <h3 data-i18n="blog13Title">Perceptual Hashing in the Browser: Near-Duplicate Image Detection</h3>
-      <p data-i18n="blog13Desc">DCT-based pHash in pure JavaScript: grayscale downscale, bit packing, Hamming distance, and banded indexing for whole image libraries.</p>
-      <span class="blog-tag">Algorithms</span>
-    </a>
-    <a href="blog/html-table-merged-cells-parsing.html" class="blog-card reveal">
-      <div class="blog-date">2026-10</div>
-      <h3 data-i18n="blog14Title">Parsing HTML Tables with Merged Cells: A Grid Normalization Algorithm</h3>
-      <p data-i18n="blog14Desc">A grid normalization algorithm for rowspan/colspan tables, multi-row header flattening, text extraction, and CSV export that opens safely.</p>
-      <span class="blog-tag">Data Extraction</span>
-    </a>
-    <a href="blog/pwa-install-offline-caching.html" class="blog-card reveal">
-      <div class="blog-date">2026-10</div>
-      <h3 data-i18n="blog15Title">PWA Install and Offline Caching: What Actually Works in 2026</h3>
-      <p data-i18n="blog15Desc">Install criteria, the beforeinstallprompt dance, iOS Safari's separate rules, versioned service worker caches, and storage persistence.</p>
-      <span class="blog-tag">PWA</span>
-    </a>
-    <a href="blog/falling-sand-canvas-simulation.html" class="blog-card reveal">
-      <div class="blog-date">2026-10</div>
-      <h3 data-i18n="blog16Title">Falling Sand on Canvas: Cellular Automata at 60 FPS</h3>
-      <p data-i18n="blog16Desc">Uint8Array grids, bottom-up iteration, ImageData rendering, and a fixed-timestep loop - the data layout that makes 60 FPS the default.</p>
-      <span class="blog-tag">Canvas</span>
-    </a>
-    <a href="blog/git-beyond-commit-and-push.html" class="blog-card reveal">
-      <div class="blog-date">2026-09</div>
-      <h3 data-i18n="blog8Title">Git Beyond Commit and Push: Reflog, Bisect, Worktree and Interactive Rebase</h3>
-      <p data-i18n="blog8Desc">Practical Git that saves hours: recover deleted work with reflog, find the commit that broke production with bisect, and work two branches at once with worktree.</p>
-      <span class="blog-tag">Git</span>
-    </a>
-    <a href="blog/modern-css-you-probably-missed.html" class="blog-card reveal">
-      <div class="blog-date">2026-09</div>
-      <h3 data-i18n="blog9Title">Modern CSS You Probably Missed: :has(), Container Queries, @layer and Native Nesting</h3>
-      <p data-i18n="blog9Desc">Seven CSS features that replace JavaScript and preprocessor workarounds — with real examples you can ship today.</p>
-      <span class="blog-tag">CSS</span>
-    </a>
-    <a href="blog/debugging-like-a-senior-engineer.html" class="blog-card reveal">
-      <div class="blog-date">2026-09</div>
-      <h3 data-i18n="blog10Title">Debugging Like a Senior Engineer: A Systematic Method That Actually Works</h3>
-      <p data-i18n="blog10Desc">Reproduce deterministically, read the whole error, cut the search space in half, work outside in, change one thing at a time, lock it in with a test.</p>
-      <span class="blog-tag">Debugging</span>
-    </a>
+    <!-- BLOG_CARDS:END -->
   </div>
   <div style="text-align:center;margin-top:2rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
     <a href="blog.html" class="btn btn-outline" style="display:inline-block;">View All Articles →</a>
@@ -1281,42 +1216,6 @@
 </section>
 
 <!-- ============================================================
-     Call to Action — Feedback Welcome
-     ============================================================ -->
-<section id="feedback">
-  <div class="section-header reveal">
-    <div class="section-tag" data-i18n="navFeedback">Feedback</div>
-    <h2 class="section-title" data-i18n="feedbackTitle">Your Voice Matters</h2>
-    <p class="section-subtitle" data-i18n="feedbackSubtitle">Every plugin gets better because of you</p>
-  </div>
-  <div class="feedback-content reveal">
-    <p class="feedback-main" data-i18n="feedbackP1">Welcome to reach out anytime — whether you've found a bug, have a feature idea, or just want to say hello.</p>
-    <p class="feedback-main" data-i18n="feedbackP2">I actively improve every extension based on user feedback. Tell me what you need, and I'll build it, ship it, and make it available to everyone.</p>
-    <div class="feedback-cards">
-      <div class="feedback-card">
-        <div class="feedback-card-icon">🐛</div>
-        <h3 data-i18n="feedbackBugTitle">Found a Bug?</h3>
-        <p data-i18n="feedbackBugDesc">Describe what happened and I'll fix it as soon as possible.</p>
-      </div>
-      <div class="feedback-card">
-        <div class="feedback-card-icon">💡</div>
-        <h3 data-i18n="feedbackFeatureTitle">Feature Request?</h3>
-        <p data-i18n="feedbackFeatureDesc">Tell me what you want — if it helps more people, I'll make it happen.</p>
-      </div>
-      <div class="feedback-card">
-        <div class="feedback-card-icon">💬</div>
-        <h3 data-i18n="feedbackChatTitle">Just Want to Chat?</h3>
-        <p data-i18n="feedbackChatDesc">Share your thoughts, suggestions, or how you use the tools. I read every email.</p>
-      </div>
-    </div>
-    <div class="feedback-cta">
-      <a href="mailto:support@annmax1983.com" class="btn-email" data-i18n="feedbackEmailBtn">📧 Send Me an Email</a>
-      <p class="feedback-note" data-i18n="feedbackNote">I reply to every message. Your feedback shapes the next update.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
      Contact
      ============================================================ -->
 <section id="contact">
@@ -1325,6 +1224,8 @@
     <h2 class="section-title" data-i18n="contactTitle">Contact</h2>
     <p class="section-subtitle" data-i18n="contactSubtitle">Got an idea? Let's talk</p>
   </div>
+
+  <p class="contact-note reveal">Found a bug, have a feature idea, or just want to say hello — everything goes to the same inbox, and I read every message.</p>
 
   <div class="contact-grid reveal">
     <a href="mailto:support@annmax1983.com" class="contact-card">

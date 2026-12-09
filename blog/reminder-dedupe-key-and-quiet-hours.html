@@ -45,7 +45,7 @@
 <body>
   <nav class="navbar"><div class="nav-inner"><a href="../" class="nav-logo">⚡ AnnMax</a><div class="article-nav"><a href="../">Home</a><a href="../blog.html">Blog</a><a href="../#extensions">Extensions</a><a href="../#pwa">PWA</a></div></div></nav>
   <div class="article">
-    <a href="../#blog" class="back">← <span id="backText">Back to Blog</span></a>
+    <a href="../blog.html" class="back">← <span id="backText">Back to Blog</span></a>
     <h1 id="articleTitle">The Hard Part of a Reminder System Is Deciding Not to Send</h1>
     <div class="meta" id="articleMeta"><span><a href="../#about" style="color:inherit;border-bottom:1px dotted currentColor;text-decoration:none;">AnnMax</a> · November 25, 2026</span><span class="reading-time">7 min read</span></div>
     <nav class="toc" id="toc"></nav>
@@ -94,6 +94,27 @@ return DateTime.SpecifyKind(localSendAt - offset, DateTimeKind.Utc);</code></pre
 <p>So a <code>failed</code> row is a deliberate dead letter, and reviving it is a manual database edit. That trade-off lives in a model comment rather than a closed ticket, which is the only reason I will remember it in a year.</p>
 <p>The same instinct runs through the parts of the stack that only move bytes. The Cloudflare Worker proxying the browser to the backend gives up on the upstream at 14 seconds while the client waits 15, because answering a request nobody is waiting for invites a retry — and those POSTs are not idempotent. The 6MB attachment cap is pinned inside the SigV4 signature, so object storage enforces it rather than the upload form. And <code>wrangler.toml</code> declares no <code>[vars]</code> at all, everything a secret, because when a name exists in both places the precedence is unspecified — and the variable that used to sit there was <code>MOCK_MODE</code>, which mints a valid JWT for any password.</p>
 <p>Composing an email and calling an API is thirty lines. The part that deserves tests is the part that decides not to.</p>
+
+<!-- ARTICLE_FOOTER:START -->
+<div class="post-author">
+  <div class="post-author-avatar" aria-hidden="true">A</div>
+  <div class="post-author-body">
+    <strong>AnnMax</strong>
+    <p>Full-stack developer with 18 years of experience. I build privacy-first browser extensions and local-first tools, and write about the engineering behind them.</p>
+    <div class="post-author-links"><a href="../#about">About</a><a href="../#contact">Contact</a></div>
+  </div>
+</div>
+<nav class="post-pagination" aria-label="Article navigation">
+    <a class="post-pagination-link" href="./unwrap-redirects-without-fetching.html">
+      <span class="post-pagination-label">Newer</span>
+      <span class="post-pagination-title">Unwrapping Redirect URLs Without Fetching Them (2026)</span>
+    </a>
+    <a class="post-pagination-link" href="./astro-i18n-marketing-site-for-slack-app.html">
+      <span class="post-pagination-label">Older</span>
+      <span class="post-pagination-title">Why My Slack App's Website Contains No Slack Code</span>
+    </a>
+</nav>
+<!-- ARTICLE_FOOTER:END -->
 
 <h2>Related Articles</h2>
 <ul class="related">

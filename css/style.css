@@ -576,11 +576,19 @@ section {
 /* ============================================================
    Contact Section
    ============================================================ */
+.contact-note {
+  max-width: 640px;
+  margin: 0 auto 2rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  text-align: center;
+}
 .contact-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 1.5rem;
-  margin-bottom: 3rem;
+  max-width: 720px;
+  margin: 0 auto 3rem;
 }
 .contact-card {
   padding: 2.5rem 2rem;
@@ -774,6 +782,81 @@ footer p { margin-bottom: 0.5rem; }
   background: rgba(99,102,241,0.1);
   color: var(--accent-3);
   font-weight: 600;
+}
+
+/* Blog toolbar: search + topic filters + month archive */
+.blog-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto 1.5rem;
+}
+.blog-search,
+.blog-month {
+  background: var(--bg-2);
+  border: 1px solid var(--border-1);
+  border-radius: 10px;
+  color: var(--text-1);
+  font: inherit;
+  font-size: 0.9rem;
+  padding: 0.65rem 0.9rem;
+  outline: none;
+}
+.blog-search { flex: 1 1 280px; }
+.blog-search:focus,
+.blog-month:focus { border-color: var(--accent-2); }
+.blog-filters { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.filter-chip {
+  background: transparent;
+  border: 1px solid var(--border-1);
+  border-radius: 20px;
+  color: var(--text-2);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.35rem 0.8rem;
+  transition: all 0.2s;
+}
+.filter-chip:hover { border-color: var(--accent-2); color: var(--text-1); }
+.filter-chip.active {
+  background: rgba(99,102,241,0.16);
+  border-color: var(--accent-2);
+  color: var(--accent-3);
+}
+.blog-result {
+  flex-basis: 100%;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  margin: 0;
+}
+.blog-card.is-hidden { display: none; }
+
+/* Progressive disclosure for long product grids */
+.ext-grid.limit-6:not(.expanded) > .ext-card:nth-child(n + 7),
+.ext-grid.limit-3:not(.expanded) > .ext-card:nth-child(n + 4) {
+  display: none;
+}
+.ext-more { margin-top: 2rem; text-align: center; }
+.ext-toggle { font-family: inherit; }
+
+/* ============================================================
+   Reduced motion
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .particles,
+  .hero-glow { display: none; }
+  .reveal { opacity: 1; transform: none; }
 }
 
 /* ============================================================

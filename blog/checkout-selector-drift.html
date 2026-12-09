@@ -73,7 +73,7 @@
 <body>
   <nav class="navbar"><div class="nav-inner"><a href="../" class="nav-logo">⚡ AnnMax</a><div class="article-nav"><a href="../">Home</a><a href="../blog.html">Blog</a><a href="../#extensions">Extensions</a><a href="../#pwa">PWA</a></div></div></nav>
   <div class="article">
-    <a href="../#blog" class="back">← <span id="backText">Back to Blog</span></a>
+    <a href="../blog.html" class="back">← <span id="backText">Back to Blog</span></a>
     <h1 id="articleTitle">Selector Drift Across 24 Checkout Flows: Building an Adapter Layer That Checks Itself</h1>
     <div class="meta" id="articleMeta"><span><a href="../#about" style="color:inherit;border-bottom:1px dotted currentColor;text-decoration:none;">AnnMax</a> · October 31, 2026</span><span class="reading-time">~9 min read</span></div>
     <nav class="toc" id="toc"></nav>
@@ -161,6 +161,27 @@ return out;</code></pre>
 <p>For each row, four assertions: no block where none is expected; the overlay appears where one is expected; the self-check reports <code>presetHit</code> or <code>genericHit</code> accordingly; and <code>lastBlocked</code> contains a selector a human can act on. The last is easy to skip and most useful in production.</p>
 <p>The seven-day window cannot be exercised in normal QA: seed <code>vkt_cl_selfcheck</code> with old timestamps rather than waiting, and do not ship altered constants — <code>SELFCHECK_MISS_WINDOW</code> and <code>SELFCHECK_MISS_LIMIT</code> are product behavior, not test knobs. Run two profiles with sync enabled: the later <code>expiresAt</code> wins, so a stale lock must never shorten the other device's.</p>
 <p>Adding preset 25 is then a checklist: walk a real cart and checkout, record only selectors that resolve to a visible element, add the URLs, total selector and item pattern, run the matrix, and watch the self-check for a week. The guard that consumes these rules — capture-phase clicks, the Shadow DOM overlay, the stored deadline, no skip button — is covered in <a href="./checkout-guard-mv3.html">Locking the Buy Button: Building a Checkout Guard in MV3</a>. The extension is <a href="https://annmax1983.com/extensions/vkt-cart-lock" target="_blank" rel="noopener">VKT Cart Lock</a>.</p>
+
+<!-- ARTICLE_FOOTER:START -->
+<div class="post-author">
+  <div class="post-author-avatar" aria-hidden="true">A</div>
+  <div class="post-author-body">
+    <strong>AnnMax</strong>
+    <p>Full-stack developer with 18 years of experience. I build privacy-first browser extensions and local-first tools, and write about the engineering behind them.</p>
+    <div class="post-author-links"><a href="../#about">About</a><a href="../#contact">Contact</a></div>
+  </div>
+</div>
+<nav class="post-pagination" aria-label="Article navigation">
+    <a class="post-pagination-link" href="./offline-lock-screen-pbkdf2.html">
+      <span class="post-pagination-label">Newer</span>
+      <span class="post-pagination-title">A Lock Screen Inside a Browser: PBKDF2, Surviving Restarts, and Honest Throttles</span>
+    </a>
+    <a class="post-pagination-link" href="./checkout-guard-mv3.html">
+      <span class="post-pagination-label">Older</span>
+      <span class="post-pagination-title">Locking the Buy Button: Building a Checkout Guard in MV3</span>
+    </a>
+</nav>
+<!-- ARTICLE_FOOTER:END -->
 
 <h2>Related Articles</h2>
 <ul class="related">

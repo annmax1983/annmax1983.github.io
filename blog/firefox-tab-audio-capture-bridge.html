@@ -45,7 +45,7 @@
 <body>
   <nav class="navbar"><div class="nav-inner"><a href="../" class="nav-logo">⚡ AnnMax</a><div class="article-nav"><a href="../">Home</a><a href="../blog.html">Blog</a><a href="../#extensions">Extensions</a><a href="../#pwa">PWA</a></div></div></nav>
   <div class="article">
-    <a href="../#blog" class="back">← <span id="backText">Back to Blog</span></a>
+    <a href="../blog.html" class="back">← <span id="backText">Back to Blog</span></a>
     <h1 id="articleTitle">Recording Tab Audio in Firefox Without tabCapture</h1>
     <div class="meta" id="articleMeta"><span><a href="../#about" style="color:inherit;border-bottom:1px dotted currentColor;text-decoration:none;">AnnMax</a> · November 15, 2026</span><span class="reading-time">10 min read</span></div>
     <nav class="toc" id="toc"></nav>
@@ -106,6 +106,27 @@ state.port.postMessage({
 <li><strong>A page with nothing playing</strong> records nothing; the popup says "start the video or audio first" rather than producing an empty file.</li>
 </ul>
 <p>Chrome's <code>tabCapture</code> records the whole tab regardless of source; Firefox's bridge records the media the page is playing. Different capability, same promise: the file is yours, on your disk, and nothing was uploaded to get it there.</p>
+
+<!-- ARTICLE_FOOTER:START -->
+<div class="post-author">
+  <div class="post-author-avatar" aria-hidden="true">A</div>
+  <div class="post-author-body">
+    <strong>AnnMax</strong>
+    <p>Full-stack developer with 18 years of experience. I build privacy-first browser extensions and local-first tools, and write about the engineering behind them.</p>
+    <div class="post-author-links"><a href="../#about">About</a><a href="../#contact">Contact</a></div>
+  </div>
+</div>
+<nav class="post-pagination" aria-label="Article navigation">
+    <a class="post-pagination-link" href="./trusted-input-account-auto-select.html">
+      <span class="post-pagination-label">Newer</span>
+      <span class="post-pagination-title">Picking the Right Account Without Ever Clicking Sign In</span>
+    </a>
+    <a class="post-pagination-link" href="./tesseract-offline-ocr-in-extension.html">
+      <span class="post-pagination-label">Older</span>
+      <span class="post-pagination-title">Tesseract in the Zip: What "100% Local OCR" Costs in an MV3 Extension</span>
+    </a>
+</nav>
+<!-- ARTICLE_FOOTER:END -->
 
 <h2>Related Articles</h2>
 <ul class="related">

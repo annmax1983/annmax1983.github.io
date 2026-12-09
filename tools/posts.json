@@ -1,0 +1,433 @@
+[
+  {
+    "file": "blog/browsingdata-origin-scoping.html",
+    "date": "2026-11-27",
+    "title": "browsingData Ignores Your Origin List for Four of Nine Data Types",
+    "desc": "chrome.browsingData.remove accepts an origins array and quietly applies it to only some data types. Downloads, form data, passwords and history ignore it entirely — and how VKT CleanMate routes around it.",
+    "tags": [
+      "Chrome Extensions",
+      "MV3",
+      "Privacy"
+    ]
+  },
+  {
+    "file": "blog/unwrap-redirects-without-fetching.html",
+    "date": "2026-11-27",
+    "title": "Unwrapping Redirect URLs Without Fetching Them (2026)",
+    "desc": "VKT LinkClean resolves Google, Facebook and Safe Links wrappers by local, hop-limited parsing — never a fetch — so no link ever leaves the browser.",
+    "tags": [
+      "VKT LinkClean",
+      "Privacy",
+      "Browser Extensions"
+    ]
+  },
+  {
+    "file": "blog/reminder-dedupe-key-and-quiet-hours.html",
+    "date": "2026-11-25",
+    "title": "The Hard Part of a Reminder System Is Deciding Not to Send",
+    "desc": "CertTrack reminds employers before their workers' credentials expire. No cron, one outbox, and three decisions that matter more than the SMTP call: the dedupe key, the account time zone, quiet hours.",
+    "tags": [
+      "Data Pipelines",
+      "Algorithms",
+      "Debugging"
+    ]
+  },
+  {
+    "file": "blog/astro-i18n-marketing-site-for-slack-app.html",
+    "date": "2026-11-25",
+    "title": "Why My Slack App's Website Contains No Slack Code",
+    "desc": "vkt-site is the marketing site for a Slack app, and the load-bearing decision was to keep every OAuth, webhook and Block Kit line in the backend repo. What one Astro catch-all route, four locales and zero shipped JavaScript can honestly own.",
+    "tags": [
+      "Frontend",
+      "Tooling",
+      "Privacy"
+    ]
+  },
+  {
+    "file": "blog/zero-dependency-static-generator-for-desktop-tools.html",
+    "date": "2026-11-25",
+    "title": "Sixty-Six Static Pages Built With Nothing but Node",
+    "desc": "How the VKT Toolkit site gets built: a zero-dependency Node script that renders six languages as real HTML files, puts a content fingerprint on every download link, and refuses to write a version number twice.",
+    "tags": [
+      "Tooling",
+      "Performance",
+      "Debugging"
+    ]
+  },
+  {
+    "file": "blog/article-extraction-scoring.html",
+    "date": "2026-11-19",
+    "title": "Scoring Paragraphs to Find the Article on a Page (2026)",
+    "desc": "PrintClean finds the article with paragraph scoring, ancestor decay and a tightening pass, then rebuilds it as a whitelist clone typeset for paper.",
+    "tags": [
+      "PrintClean",
+      "Print",
+      "Browser Extensions"
+    ]
+  },
+  {
+    "file": "blog/tab-sessions-without-a-server.html",
+    "date": "2026-11-19",
+    "title": "Saving Tab Sessions Without a Server (2026)",
+    "desc": "TabCoffer saves named tab sessions with chrome.tabs and storage.local, restores them in one click, and backs up to a JSON file you own — no account, no cloud.",
+    "tags": [
+      "TabCoffer",
+      "Productivity",
+      "Browser Extensions"
+    ]
+  },
+  {
+    "file": "blog/remember-scroll-position-on-long-pages.html",
+    "date": "2026-11-17",
+    "title": "How to Remember Your Scroll Position on Long Pages (2026)",
+    "desc": "ReadPos saves your scroll position locally with a debounced write, restores it after confirmation, and keeps a pausable per-site history.",
+    "tags": [
+      "ReadPos",
+      "Productivity",
+      "Browser Extensions"
+    ]
+  },
+  {
+    "file": "blog/bookmark-login-pages-without-saving-passwords.html",
+    "date": "2026-11-17",
+    "title": "How to Bookmark Login Pages Without Saving Passwords (2026)",
+    "desc": "LoginDock bookmarks login pages without ever reading or storing a password — your browser fills the credentials and you reopen in one click.",
+    "tags": [
+      "LoginDock",
+      "Security",
+      "Browser Extensions"
+    ]
+  },
+  {
+    "file": "blog/record-tab-audio-to-mp3-locally.html",
+    "date": "2026-11-17",
+    "title": "How to Record Tab Audio to MP3 Without Uploading It (2026)",
+    "desc": "TabTape records one tab's audio to MP3 locally in one-second blocks, into your own Downloads/TabTape folder — never uploaded.",
+    "tags": [
+      "TabTape",
+      "Audio",
+      "Browser Extensions"
+    ]
+  },
+  {
+    "file": "blog/copy-text-from-screenshot-without-uploading.html",
+    "date": "2026-11-17",
+    "title": "How to Copy Text From a Screenshot Without Uploading It (2026)",
+    "desc": "SnapOCR copies text from a screenshot without uploading it: crop in memory, recognize with local Tesseract WASM, and work offline.",
+    "tags": [
+      "SnapOCR",
+      "OCR",
+      "Browser Extensions"
+    ]
+  },
+  {
+    "file": "blog/calculate-real-amazon-fba-profit.html",
+    "date": "2026-11-17",
+    "title": "How to Calculate Real Amazon FBA Profit Per Product (2026)",
+    "desc": "MarginMate calculates real Amazon FBA profit per product locally, with FBA fees, commission, storage and VAT broken out line by line.",
+    "tags": [
+      "MarginMate",
+      "E-commerce",
+      "Browser Extensions"
+    ]
+  },
+  {
+    "file": "blog/trusted-input-account-auto-select.html",
+    "date": "2026-11-15",
+    "title": "Picking the Right Account Without Ever Clicking Sign In",
+    "desc": "Trusted input sessions, username read-back calibration against dropdown drift, and the invariant that the extension never submits a login form.",
+    "tags": [
+      "Chrome Extensions",
+      "MV3",
+      "Security"
+    ]
+  },
+  {
+    "file": "blog/firefox-tab-audio-capture-bridge.html",
+    "date": "2026-11-15",
+    "title": "Recording Tab Audio in Firefox Without tabCapture",
+    "desc": "captureStream/mozCaptureStream, dead-stream bookkeeping, a port that keeps the event page alive, and chunked lamejs encoding with flat memory.",
+    "tags": [
+      "Firefox",
+      "Web Audio",
+      "MV3"
+    ]
+  },
+  {
+    "file": "blog/tesseract-offline-ocr-in-extension.html",
+    "date": "2026-11-05",
+    "title": "Tesseract in the Zip: What \"100% Local OCR\" Costs in an MV3 Extension",
+    "desc": "What the no-upload promise forces into code: a whitelisted vendor build, one host permission, CSS-pixel to physical-pixel crop math, a storage handoff, and a quota that only bills successful runs.",
+    "tags": [
+      "Chrome Extensions",
+      "MV3",
+      "WebAssembly"
+    ]
+  },
+  {
+    "file": "blog/amazon-fee-table-hot-reload.html",
+    "date": "2026-11-05",
+    "title": "A Fee Table That Updates Itself: Hot-Reloading Amazon's Numbers in an MV3 Extension",
+    "desc": "A hand-transcribed fee table that updates without a store release: the export tool, the daily alarm, the schema guard, the version-string trap, and a calculator that stays pure.",
+    "tags": [
+      "Chrome Extensions",
+      "MV3",
+      "Data Pipelines"
+    ]
+  },
+  {
+    "file": "blog/shadow-dom-overlay-tab-privacy.html",
+    "date": "2026-11-04",
+    "title": "Covering Every Tab Without Navigating: A Closed Shadow-DOM Veil in MV3",
+    "desc": "Why VKT VeilMate hides browser tabs with a closed shadow-DOM overlay instead of navigating pages away: event interception, self-healing host elements, and lossless unlock in Manifest V3.",
+    "tags": [
+      "Chrome Extensions",
+      "MV3",
+      "Shadow DOM"
+    ]
+  },
+  {
+    "file": "blog/offline-lock-screen-pbkdf2.html",
+    "date": "2026-11-03",
+    "title": "A Lock Screen Inside a Browser: PBKDF2, Surviving Restarts, and Honest Throttles",
+    "desc": "How VKT VeilMate builds a lock screen inside a browser extension: PBKDF2-SHA256 at 310,000 iterations, lock state that survives a restart, cooldowns computed from deadlines instead of ticks, and alarms that outlive the service worker.",
+    "tags": [
+      "Chrome Extensions",
+      "MV3",
+      "Web Crypto"
+    ]
+  },
+  {
+    "file": "blog/checkout-selector-drift.html",
+    "date": "2026-10-31",
+    "title": "Selector Drift Across 24 Checkout Flows: Building an Adapter Layer That Checks Itself",
+    "desc": "Why 24 site presets and a generic fallback must coexist, how multilingual button text and dual URL/DOM signals are matched, and how a passive self-check detects selector drift without scanning whole sites.",
+    "tags": [
+      "Chrome Extensions",
+      "MV3",
+      "Selectors"
+    ]
+  },
+  {
+    "file": "blog/checkout-guard-mv3.html",
+    "date": "2026-10-29",
+    "title": "Locking the Buy Button: Building a Checkout Guard in MV3",
+    "desc": "A DOM-only checkout guard for MV3: document_start injection in all frames, capture-phase click and submit interception, a Shadow DOM overlay, stored deadlines with alarms, and the cost of shipping no skip button.",
+    "tags": [
+      "Chrome Extensions",
+      "MV3",
+      "DOM"
+    ]
+  },
+  {
+    "file": "blog/license-validation-failure-modes.html",
+    "date": "2026-10-26",
+    "title": "Six Ways License Validation Fails Silently in Browser Extensions",
+    "desc": "Offline-forever Pro, UI and background disagreeing on expiry, in-flight snapshot races, HTTP 200 with valid:false, dead code behind a missing export.",
+    "tags": [
+      "Licensing",
+      "Security"
+    ]
+  },
+  {
+    "file": "blog/html-table-to-xlsx-edge-cases.html",
+    "date": "2026-10-23",
+    "title": "From HTML Table to XLSX: rowspan=0, Pinned Column Clones and Formula Injection",
+    "desc": "Measure rows, split headers, MUI pinned clones, AG Grid wrappers, Excel hard limits, and sanitising formulas without breaking phone numbers.",
+    "tags": [
+      "Data Extraction",
+      "Algorithms"
+    ]
+  },
+  {
+    "file": "blog/full-page-screenshot-geometry-budget.html",
+    "date": "2026-10-21",
+    "title": "80,000 Pixels Tall: Geometry Budgets, Viewport Traps and a Deadlock in MV3 Full-Page Capture",
+    "desc": "An infinite feed at 85,691 px, the viewport trick that captures half a page, a 10 MB storage wall, and a lock that survived until browser restart.",
+    "tags": [
+      "Chrome Extensions",
+      "MV3"
+    ]
+  },
+  {
+    "file": "blog/extension-css-injection-csp.html",
+    "date": "2026-10-19",
+    "title": "world: 'MAIN' Is the One Injection Path CSP Kills",
+    "desc": "Style element present, 632 characters of CSS, no error, no effect. The measured three-way comparison of MAIN, ISOLATED and chrome.scripting.insertCSS.",
+    "tags": [
+      "CSP",
+      "Chrome Extensions"
+    ]
+  },
+  {
+    "file": "blog/anti-hotlink-image-downloads.html",
+    "date": "2026-10-16",
+    "title": "Referer You Cannot Set: Anti-Hotlink Image Downloads in MV3",
+    "desc": "\"Completed 40 images\", zero files saved. Why downloads.download ignores Referer, how DNR rule slots get clobbered, and the blob pipeline MV3 forces you into.",
+    "tags": [
+      "Chrome Extensions",
+      "DNR"
+    ]
+  },
+  {
+    "file": "blog/full-page-screenshot-stitching.html",
+    "date": "2026-10-13",
+    "title": "Full-Page Screenshots in Chrome Extensions: Stitching, Fixed Elements and Memory Limits",
+    "desc": "captureVisibleTab quota pacing, scroll-and-stitch with devicePixelRatio, hiding fixed headers, canvas size limits, and the CDP captureBeyondViewport alternative.",
+    "tags": [
+      "Chrome Extensions",
+      "Canvas"
+    ]
+  },
+  {
+    "file": "blog/totp-web-crypto-implementation.html",
+    "date": "2026-10-11",
+    "title": "TOTP from Scratch: Building an Offline 2FA Authenticator with Web Crypto",
+    "desc": "Implement RFC 6238 in the browser with zero dependencies: Base32, HMAC via Web Crypto, dynamic truncation, otpauth URIs, and RFC test vectors.",
+    "tags": [
+      "Security",
+      "Web Crypto"
+    ]
+  },
+  {
+    "file": "blog/perceptual-hash-image-dedup.html",
+    "date": "2026-10-09",
+    "title": "Perceptual Hashing in the Browser: Near-Duplicate Image Detection",
+    "desc": "DCT-based pHash in pure JavaScript: grayscale downscale, bit packing, Hamming distance, and banded indexing for whole image libraries.",
+    "tags": [
+      "Image Processing",
+      "Algorithms"
+    ]
+  },
+  {
+    "file": "blog/html-table-merged-cells-parsing.html",
+    "date": "2026-10-06",
+    "title": "Parsing HTML Tables with Merged Cells: A Grid Normalization Algorithm",
+    "desc": "A grid normalization algorithm for rowspan/colspan tables, multi-row header flattening, text extraction, and CSV export that opens safely.",
+    "tags": [
+      "Algorithms",
+      "Data Extraction"
+    ]
+  },
+  {
+    "file": "blog/pwa-install-offline-caching.html",
+    "date": "2026-10-03",
+    "title": "PWA Install and Offline Caching: What Actually Works in 2026",
+    "desc": "Install criteria, the beforeinstallprompt dance, iOS Safari's separate rules, versioned service worker caches, and storage persistence.",
+    "tags": [
+      "PWA",
+      "ServiceWorker"
+    ]
+  },
+  {
+    "file": "blog/falling-sand-canvas-simulation.html",
+    "date": "2026-10-01",
+    "title": "Falling Sand on Canvas: Cellular Automata at 60 FPS",
+    "desc": "Uint8Array grids, bottom-up iteration, ImageData rendering, and a fixed-timestep loop — the data layout that makes 60 FPS the default.",
+    "tags": [
+      "Canvas",
+      "Performance"
+    ]
+  },
+  {
+    "file": "blog/modern-css-you-probably-missed.html",
+    "date": "2026-09-30",
+    "title": "Modern CSS You Probably Missed: :has(), Container Queries, @layer and Native Nesting",
+    "desc": "Seven CSS features that replace JavaScript and preprocessor workarounds — with real examples you can ship today.",
+    "tags": [
+      "CSS",
+      "Frontend"
+    ]
+  },
+  {
+    "file": "blog/git-beyond-commit-and-push.html",
+    "date": "2026-09-23",
+    "title": "Git Beyond Commit and Push: Reflog, Bisect, Worktree and Interactive Rebase",
+    "desc": "Practical Git that saves hours: recover deleted work with reflog, find the commit that broke production with bisect, and work two branches at once with worktree.",
+    "tags": [
+      "Git",
+      "Tooling"
+    ]
+  },
+  {
+    "file": "blog/debugging-like-a-senior-engineer.html",
+    "date": "2026-09-15",
+    "title": "Debugging Like a Senior Engineer: A Systematic Method That Actually Works",
+    "desc": "Reproduce deterministically, read the whole error, cut the search space in half, work outside in, change one thing at a time, lock it in with a test.",
+    "tags": [
+      "Debugging",
+      "Methodology"
+    ]
+  },
+  {
+    "file": "blog/sqlite-opfs-local-first-database.html",
+    "date": "2026-09-08",
+    "title": "SQLite in the Browser: Building a Local-First Database with OPFS",
+    "desc": "Run a full SQLite database in the browser using WebAssembly and OPFS. Persistent, fast, and completely offline. No server required.",
+    "tags": [
+      "SQLite",
+      "OPFS",
+      "WebAssembly"
+    ]
+  },
+  {
+    "file": "blog/webgpu-browser-ai-inference.html",
+    "date": "2026-09-01",
+    "title": "WebGPU in 2026: Running AI Inference and Parallel Computing in Your Browser",
+    "desc": "WebGPU brings GPU-accelerated computing to the browser. Run AI models, process images, and perform parallel computation entirely client-side.",
+    "tags": [
+      "WebGPU",
+      "AI"
+    ]
+  },
+  {
+    "file": "blog/webassembly-image-processing.html",
+    "date": "2026-08-31",
+    "title": "WebAssembly Image Processing in the Browser: From Pixels to Formats",
+    "desc": "Build high-performance, zero-network image processing pipelines with Canvas API and WebAssembly. PNG, JPEG, WebP, AVIF conversion with real code examples.",
+    "tags": [
+      "WebAssembly",
+      "Image Processing"
+    ]
+  },
+  {
+    "file": "blog/browser-fingerprinting-privacy.html",
+    "date": "2026-08-01",
+    "title": "Browser Fingerprinting Explained: 30 Ways You're Being Tracked Online",
+    "desc": "Canvas, WebGL, AudioContext, font enumeration, and 26 more fingerprinting vectors. How websites identify you without cookies and how to defend your privacy.",
+    "tags": [
+      "Privacy",
+      "Security"
+    ]
+  },
+  {
+    "file": "blog/offscreen-image-processing.html",
+    "date": "2026-07-01",
+    "title": "Local-Only Image Processing Architecture via Offscreen Documents",
+    "desc": "Zero-network image conversion, batch processing with memory management, CDP screenshots, and clipboard operations — all without a single fetch() call.",
+    "tags": [
+      "Offscreen",
+      "Chrome Extensions"
+    ]
+  },
+  {
+    "file": "blog/least-privilege-review.html",
+    "date": "2026-06-01",
+    "title": "Least Privilege Implementation & Chrome Web Store Review Checklist",
+    "desc": "activeTab dynamic injection, permission minimization, top 12 rejection reasons with fixes, and multi-browser compatibility strategies.",
+    "tags": [
+      "Permissions",
+      "Chrome Web Store"
+    ]
+  },
+  {
+    "file": "blog/service-worker-resilience.html",
+    "date": "2026-05-01",
+    "title": "Service Worker Resilience & State Persistence for MV3",
+    "desc": "Production patterns for handling SW termination, persistent task queues, alarm-based timers, and ACK-based messaging in Manifest V3 extensions.",
+    "tags": [
+      "ServiceWorker",
+      "MV3"
+    ]
+  }
+]

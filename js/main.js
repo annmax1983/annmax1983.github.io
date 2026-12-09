@@ -50,8 +50,10 @@
   });
 
   if (navToggle) {
+    navToggle.setAttribute('aria-expanded', 'false');
     navToggle.addEventListener('click', function () {
-      navLinks.classList.toggle('open');
+      var open = navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
   }
 
@@ -125,6 +127,22 @@
       if (target) {
         target.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
+    });
+  });
+
+  // ---- Progressive disclosure for long product grids ----
+  document.querySelectorAll('.ext-toggle').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var grid = document.querySelector(btn.dataset.target);
+      if (!grid) return;
+      var expanded = grid.classList.toggle('expanded');
+      if (expanded) {
+        grid.querySelectorAll('.ext-card').forEach(function (card) {
+          card.classList.add('visible');
+        });
+      }
+      btn.textContent = expanded ? btn.dataset.less : btn.dataset.more;
+      btn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
     });
   });
 

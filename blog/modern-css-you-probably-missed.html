@@ -47,7 +47,7 @@
 <body>
   <nav class="navbar"><div class="nav-inner"><a href="../" class="nav-logo">⚡ AnnMax</a><div class="article-nav"><a href="../">Home</a><a href="../blog.html">Blog</a><a href="../#extensions">Extensions</a><a href="../#pwa">PWA</a></div></div></nav>
   <div class="article">
-    <a href="../#blog" class="back">← <span id="backText">Back to Blog</span></a>
+    <a href="../blog.html" class="back">← <span id="backText">Back to Blog</span></a>
     <h1 id="articleTitle">Modern CSS You Probably Missed: :has(), Container Queries, @layer and Native Nesting</h1>
     <div class="meta" id="articleMeta"><span><a href="../#about" style="color:inherit;border-bottom:1px dotted currentColor;text-decoration:none;">AnnMax</a> · September 30, 2026</span><span class="reading-time">~12 min read</span></div>
     <nav class="toc" id="toc"></nav>
@@ -209,6 +209,27 @@
 }</code></pre>
 <p>My approach: use <code>@layer</code>, logical properties, and <code>color-mix()</code> freely — the failure modes are cosmetic. For <code>:has()</code>, container queries, and <code>subgrid</code>, pair them with <code>@supports</code> if the fallback layout would genuinely break, and skip the guard if the fallback is merely less polished.</p>
 <p>The pattern behind all seven features is the same: CSS keeps absorbing the things we used to need JavaScript or a preprocessor for. Every year, the amount of styling logic that has to live outside CSS gets smaller.</p>
+<!-- ARTICLE_FOOTER:START -->
+<div class="post-author">
+  <div class="post-author-avatar" aria-hidden="true">A</div>
+  <div class="post-author-body">
+    <strong>AnnMax</strong>
+    <p>Full-stack developer with 18 years of experience. I build privacy-first browser extensions and local-first tools, and write about the engineering behind them.</p>
+    <div class="post-author-links"><a href="../#about">About</a><a href="../#contact">Contact</a></div>
+  </div>
+</div>
+<nav class="post-pagination" aria-label="Article navigation">
+    <a class="post-pagination-link" href="./falling-sand-canvas-simulation.html">
+      <span class="post-pagination-label">Newer</span>
+      <span class="post-pagination-title">Falling Sand on Canvas: Cellular Automata at 60 FPS</span>
+    </a>
+    <a class="post-pagination-link" href="./git-beyond-commit-and-push.html">
+      <span class="post-pagination-label">Older</span>
+      <span class="post-pagination-title">Git Beyond Commit and Push: Reflog, Bisect, Worktree and Interactive Rebase</span>
+    </a>
+</nav>
+<!-- ARTICLE_FOOTER:END -->
+
 <h2>Related Articles</h2>
 <ul class="related">
   <li><a href="./debugging-like-a-senior-engineer.html">Debugging Like a Senior Engineer</a></li>
